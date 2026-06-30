@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "the-san-francisco-fog-design-system-mr0yt6z7",
+  "title": "The San Francisco Fog Design System",
+  "version": "0.1.0",
+  "description": "--- name: \"The San Francisco Fog\" description: \"The San Francisco Fog Rugby Football Club is the first gay and inclusive rugby club on the West Coast. Founded in 2000, the Fog has the vision to be the preeminent rugby cl",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
